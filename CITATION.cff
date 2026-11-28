@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this hypothesis, please cite this repository."
+title: "As Above, So Below: Gated Participation and Integration"
+authors:
+  - family-names: Sehie
+    given-names: Steve
+    affiliation: Independent Researcher
+version: 1.0.0
+repository-code: https://github.com/ssehie/GPI-Theory
+abstract: "An AI-assisted interdisciplinary hypothesis concerning gated biological participation, returning information, and integration across scales. Not peer reviewed."
