@@ -1,12 +1,13 @@
-# As Above, So Below
+# Gated Participation and Integration
 
-**Steve Sehie, Independent Researcher**
+**Steve Sehie, Independent Researcher, Kansas, USA**
 
-Gated Participation and Integration (GPI) is a proposed cross-scale analogy between biological information processing and metaphysical models of consciousness. It explores mitochondrial signaling, molecular gates, retrograde information transfer, and cycles of expansion and integration, alongside the seven-chakra and Oversoul frameworks.
+The full *As Above, So Below* hypothesis paper is now available in this public repository.
 
-This is an AI-assisted hypothesis, not a peer-reviewed finding. Biological mechanisms do not establish the metaphysical claims. The full manuscript is pending upload.
+- [Publication overview and downloads](README.md)
+- [Full PDF](As_Above_So_Below.pdf)
+- [Editable Word document](As_Above_So_Below.docx)
+- [Full manuscript online](MANUSCRIPT.md)
+- [References](REFERENCES.md)
 
-## Selected background
-- [Mitochondrial signal transduction](https://pubmed.ncbi.nlm.nih.gov/36323233/)
-- [Fumarase reverse translocation](https://pubmed.ncbi.nlm.nih.gov/12960177/)
-- [DELE1 signaling](https://pubmed.ncbi.nlm.nih.gov/35388015/)
+GPI explores selective biological gates, returning information, and integration across scales alongside the seven-chakra and Oversoul frameworks. Original conceptual framework by Steve Sehie; literature research and manuscript preparation assisted by ChatGPT. Public hypothesis preprint, version 1.0.0; not peer reviewed. The biological mechanisms do not establish the metaphysical interpretation.

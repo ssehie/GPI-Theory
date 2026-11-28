@@ -1,10 +1,30 @@
 cff-version: 1.2.0
-message: "If you use this hypothesis, please cite this repository."
-title: "As Above, So Below: Gated Participation and Integration"
+message: "Please cite the hypothesis paper using the preferred citation below."
+title: "As Above, So Below: Gated participation, returning information, and the integration of experience across biological scales"
 authors:
-  - family-names: Sehie
-    given-names: Steve
-    affiliation: Independent Researcher
-version: 1.0.0
-repository-code: https://github.com/ssehie/GPI-Theory
-abstract: "An AI-assisted interdisciplinary hypothesis concerning gated biological participation, returning information, and integration across scales. Not peer reviewed."
+  - family-names: "Sehie"
+    given-names: "Steve"
+    affiliation: "Independent Researcher, Kansas, USA"
+version: "1.0.0"
+date-released: "2026-11-28"
+url: "https://github.com/ssehie/GPI-Theory"
+abstract: "An AI-assisted hypothesis preprint examining gated biological participation, returning information, and integration across scales in comparison with chakra symbolism and the Oversoul framework. Not peer reviewed."
+keywords:
+  - "Gated Participation and Integration"
+  - "mitochondrial signaling"
+  - "retrograde signaling"
+  - "cellular memory"
+  - "consciousness"
+  - "metaphysics"
+preferred-citation:
+  type: report
+  title: "As Above, So Below: Gated participation, returning information, and the integration of experience across biological scales"
+  authors:
+    - family-names: "Sehie"
+      given-names: "Steve"
+      affiliation: "Independent Researcher, Kansas, USA"
+  year: 2026
+  date-published: "2026-11-28"
+  version: "1.0.0"
+  url: "https://github.com/ssehie/GPI-Theory"
+  notes: "Public hypothesis preprint; not peer reviewed. Literature research and manuscript preparation assisted by ChatGPT."
